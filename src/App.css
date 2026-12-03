@@ -1,0 +1,289 @@
+#root {
+  min-height: 100vh;
+}
+
+.page-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--pink);
+}
+
+.navbar {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  color: var(--heading);
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-link {
+  padding: 9px 13px;
+  color: #333333;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  background: #fff;
+}
+
+.main-content {
+  min-height: 500px;
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+
+.site-footer {
+  padding: 18px;
+  border-top: 1px solid var(--border);
+  background: #f2f2f2;
+  color: var(--muted);
+  text-align: center;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--heading);
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid var(--primary);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.button-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: var(--primary-hover);
+}
+
+.button-secondary {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--heading);
+}
+
+.welcome-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  background: var(--light-pink);
+}
+
+.welcome-actions {
+  margin-top: 20px;
+}
+
+.welcome-actions .button {
+  margin-right: 8px;
+}
+
+.feature-section {
+  margin-top: 25px;
+}
+
+.feature-grid,
+.form-grid,
+.booking-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.feature-card {
+  padding: 15px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+}
+
+.page-heading {
+  margin-bottom: 20px;
+}
+
+.form-card,
+.empty-state,
+.booking-card,
+.login-card {
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+}
+
+.form-card {
+  max-width: 700px;
+}
+
+.form-grid {
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 15px;
+}
+
+.form-field {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.form-field-wide {
+  grid-column: 1 / -1;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 9px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.success-message {
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #eff8f0;
+  color: #376849;
+}
+
+.empty-state {
+  max-width: 520px;
+}
+
+.simple-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.simple-table th,
+.simple-table td {
+  padding: 10px;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.simple-table th {
+  background: var(--pink);
+}
+
+.booking-card {
+  margin-bottom: 15px;
+}
+
+.booking-card h2 {
+  margin-top: 0;
+}
+
+.login-page {
+  min-height: 100vh;
+  padding-top: 80px;
+  background: var(--light-pink);
+}
+
+.login-card {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.login-description,
+.login-message,
+.page-heading p,
+.feature-card p {
+  color: var(--muted);
+}
+
+.login-form {
+  margin-top: 15px;
+}
+
+.password-visibility {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: -5px 0 15px;
+  font-size: 14px;
+}
+
+.auth-switch {
+  margin-bottom: 0;
+}
+
+.auth-error {
+  color: var(--primary-hover);
+}
+
+.login-button {
+  width: 100%;
+}
+
+.back-home {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--heading);
+}
+
+@media (max-width: 750px) {
+  .page-container {
+    width: 94%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .feature-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .simple-table {
+    display: block;
+    overflow-x: auto;
+  }
+}

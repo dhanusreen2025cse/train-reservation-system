@@ -1,0 +1,48 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background: #ffffff;
+
+  --page-bg: #ffffff;
+  --pink: #f8dfe7;
+  --light-pink: #fff5f7;
+  --primary: #b95f7a;
+  --primary-hover: #9f4c67;
+  --heading: #6d3548;
+  --text: #333333;
+  --muted: #666666;
+  --border: #dddddd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page-bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: #6f3348;
+  background: #f8c9d8;
+}
